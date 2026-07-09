@@ -178,19 +178,21 @@
 .cont p{
   margin-top: 100px;
 }
-.cont h2,
-.cont p{
-    opacity: 0;
-    transform: translateY(50px);
-    transition: 0.8s;
-}
 
-.cont h2.show,
-.cont p.show{
-    opacity: 1;
-    transform: translateY(0);
-}
+@media (max-width: 768px) {
+ 
 
+    .cont h2 {
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .cont p {
+        font-size: 15px;
+        margin-top: 30px;
+        line-height: 1.6;
+    }
+}
 
   .name-display {
     font-family: 'Great Vibes', cursive;
@@ -513,10 +515,13 @@
         font-size:11px;
     }
 
-    .locl{
-        width:90%;
-        height:150px;
-        margin:30px auto 0;
+       .local a {
+        width: 90%;
+        max-width: 320px;
+        height: 180px;
+        margin-right: auto;
+        margin-left: auto;
+        margin-bottom: 50px;
     }
 
     .locl h1{
@@ -526,13 +531,7 @@
         font-size:24px;
     }
 
-    .local{
-        width:90%;
-        height:220px;
-        margin-bottom: 150px;
-        margin-right: 35px;
-        background-size:cover;
-    }
+ 
 
     .local i{
         font-size:35px;
